@@ -4,5 +4,5 @@ Thanks for downloading Database driven Localization Provider.
 
 
 --
-Greetings from Latvia (Riga)
-Valdis Iljuconoks (aka Tech Fellow)
+Greetings from Latvia (Riga)<br/>
+_Valdis Iljuconoks (aka Tech Fellow)_
