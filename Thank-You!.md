@@ -1,3 +1,8 @@
 Thanks for downloading Database driven Localization Provider.
 
-[Here are]() some intro steps!
+[Here is](https://github.com/valdisiljuconoks/LocalizationProvider/wiki) more info about features this library will bring you!
+
+
+--
+Greetings from Latvia (Riga)
+Valdis Iljuconoks (aka Tech Fellow)
