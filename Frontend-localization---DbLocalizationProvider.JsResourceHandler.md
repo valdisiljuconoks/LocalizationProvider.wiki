@@ -8,6 +8,12 @@ So setup for the client-side resource localization with help of DbLocalizationPr
 <script src="/jsl10n/{beginning-of-resource-keys}">
 ```
 
+or
+
+```
+@Html.GetTranslations(typeof(...{type of the class holding resources}...))
+```
+
 You have to specify beginning of resource keys to fetch those from the server. For instance you have following resources defined in your code:
 
 ```csharp
@@ -42,6 +48,12 @@ If we include following script tag:
 
 ```html
 <script src="/jsl10n/MyProject"></script>
+```
+
+or
+
+```
+@Html.GetTranslations(typeof(MyProject))
 ```
 
 All resources from both classes will be retrieved:
@@ -79,6 +91,12 @@ Sometimes it's also necessary to fetch translations for other language. This is 
 
 ```html
 <script src="/jsl10n/MyProject?lang=no"></script>
+```
+
+or
+
+```
+@Html.GetTranslations(typeof(MyProject), language: "no")
 ```
 
 **Note:** Those resources that do not have translation in requested language will not be emitted in resulting `json` response.
